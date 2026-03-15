@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Privacy Policy — Airbnb Revenue Analyzer</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a1a; background: #fafafa; }
+    .container { max-width: 720px; margin: 0 auto; padding: 48px 24px; }
+    h1 { font-size: 1.75rem; margin-bottom: 8px; }
+    .subtitle { color: #666; margin-bottom: 32px; font-size: 0.95rem; }
+    h2 { font-size: 1.15rem; margin-top: 32px; margin-bottom: 12px; color: #111; }
+    p, li { font-size: 0.95rem; color: #333; margin-bottom: 8px; }
+    ul { padding-left: 24px; margin-bottom: 16px; }
+    .updated { color: #999; font-size: 0.85rem; margin-top: 48px; padding-top: 24px; border-top: 1px solid #e0e0e0; }
+    a { color: #0066cc; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    code { background: #f0f0f0; padding: 2px 6px; border-radius: 3px; font-size: 0.9em; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>Privacy Policy</h1>
+    <p class="subtitle">Airbnb Revenue Analyzer — Chrome Extension</p>
+
+    <h2>Overview</h2>
+    <p>Airbnb Revenue Analyzer ("the Extension") estimates monthly rental revenue for Airbnb listings by reading publicly visible page data. We are committed to protecting your privacy and being transparent about what data we access and how we use it.</p>
+
+    <h2>Data We Access</h2>
+    <p>When you visit an Airbnb listing page, the Extension reads the following <strong>publicly visible</strong> information from the page:</p>
+    <ul>
+      <li>Nightly price displayed on the listing</li>
+      <li>Calendar availability (blocked/available dates)</li>
+      <li>Number of reviews and average rating</li>
+      <li>Listing title and URL</li>
+    </ul>
+    <p>This data is processed <strong>entirely on your device</strong> to generate revenue estimates. It is not sent to any external server.</p>
+
+    <h2>Data We Store Locally</h2>
+    <p>The Extension uses <code>chrome.storage.local</code> to store the following data on your device:</p>
+    <ul>
+      <li><strong>Analysis history</strong> — A list of previously analyzed listings (title, URL, estimated revenue) so you can review past estimates in the popup.</li>
+      <li><strong>Daily usage count</strong> — A simple counter of how many analyses you run per day, displayed in the popup.</li>
+      <li><strong>Anonymous client ID</strong> — A randomly generated UUID used solely for anonymous analytics (see below). This ID cannot be linked to your identity.</li>
+    </ul>
+    <p>All locally stored data can be cleared by removing the Extension.</p>
+
+    <h2>Anonymous Analytics</h2>
+    <p>The Extension sends anonymous usage events to Google Analytics 4 via the Measurement Protocol. These events include:</p>
+    <ul>
+      <li>Extension install and update events</li>
+      <li>Analysis execution events (that an analysis was run, not the listing details)</li>
+    </ul>
+    <p>These events are associated with a randomly generated client ID and contain <strong>no personally identifiable information</strong>. No listing URLs, prices, or browsing history are sent to Google Analytics.</p>
+
+    <h2>Data We Do NOT Collect</h2>
+    <ul>
+      <li>Personal information (name, email, address, phone number)</li>
+      <li>Authentication credentials or passwords</li>
+      <li>Browsing history or activity on non-Airbnb websites</li>
+      <li>Financial or payment information</li>
+      <li>Location data</li>
+      <li>Keystrokes, clicks, or mouse movements</li>
+    </ul>
+
+    <h2>Third-Party Services</h2>
+    <p>The only third-party service used is <strong>Google Analytics 4</strong> for anonymous usage statistics. Google's privacy policy applies to the data they receive: <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy Policy</a>.</p>
+
+    <h2>Data Sharing</h2>
+    <p>We do not sell, transfer, or share any user data with third parties, except for the anonymous analytics events sent to Google Analytics as described above.</p>
+
+    <h2>Permissions</h2>
+    <ul>
+      <li><strong>activeTab</strong> — To access the currently open Airbnb listing page and read visible pricing and calendar data.</li>
+      <li><strong>storage</strong> — To save analysis history and preferences locally on your device.</li>
+      <li><strong>Host permissions (airbnb.com and regional domains)</strong> — To inject the content script that reads listing data and displays the revenue estimate overlay on Airbnb pages.</li>
+    </ul>
+
+    <h2>Changes to This Policy</h2>
+    <p>If we make changes to this privacy policy, we will update the "Last updated" date below. Continued use of the Extension after changes constitutes acceptance of the updated policy.</p>
+
+    <h2>Contact</h2>
+    <p>If you have questions about this privacy policy, please open an issue on our <a href="https://github.com/UeberUeber/airbnb-revenue-analyzer/issues" target="_blank" rel="noopener">GitHub repository</a>.</p>
+
+    <p class="updated">Last updated: March 15, 2026</p>
+  </div>
+</body>
+</html>
